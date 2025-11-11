@@ -1,0 +1,158 @@
+{
+  "stats": {
+    "users": 18400,
+    "sales": 2100,
+    "visits": 84600,
+    "revenue": 124800
+  },
+  "visits": [
+    {
+      "day": "Seg",
+      "visits": 400
+    },
+    {
+      "day": "Ter",
+      "visits": 600
+    },
+    {
+      "day": "Qua",
+      "visits": 750
+    },
+    {
+      "day": "Qui",
+      "visits": 900
+    },
+    {
+      "day": "Sex",
+      "visits": 1200
+    },
+    {
+      "day": "Sáb",
+      "visits": 900
+    },
+    {
+      "day": "Dom",
+      "visits": 700
+    }
+  ],
+  "sales_by_channel": [
+    {
+      "channel": "Online",
+      "value": 1200
+    },
+    {
+      "channel": "Loja",
+      "value": 650
+    },
+    {
+      "channel": "Parceiros",
+      "value": 250
+    }
+  ],
+  "sales_by_day": [
+    {
+      "day": "Seg",
+      "sales": 30
+    },
+    {
+      "day": "Ter",
+      "sales": 45
+    },
+    {
+      "day": "Qua",
+      "sales": 60
+    },
+    {
+      "day": "Qui",
+      "sales": 80
+    },
+    {
+      "day": "Sex",
+      "sales": 120
+    },
+    {
+      "day": "Sáb",
+      "sales": 90
+    },
+    {
+      "day": "Dom",
+      "sales": 70
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "user": "Deivid Brito",
+      "email": "deivid@smartdash.com",
+      "password": "1402",
+      "role": "Analista",
+      "last": "2025-11-09"
+    },
+    {
+      "id": 2,
+      "user": "Jully Karine",
+      "email": "jully@smartdash.com",
+      "password": "1104",
+      "role": "Vendas",
+      "last": "2025-11-10"
+    },
+    {
+      "id": 3,
+      "user": "Ybson Ryan",
+      "email": "ybson@smartdash.com",
+      "password": "1004",
+      "role": "TI",
+      "last": "2025-11-08"
+    },
+    {
+      "id": 4,
+      "user": "Joao Alves",
+      "email": "joao@smartdash.com",
+      "password": "123",
+      "role": "Segurança",
+      "last": "2025-11-07"
+    },
+    {
+      "id": 5,
+      "user": "Bruno Lima",
+      "email": "bruno@smartdash.com",
+      "password": "123",
+      "role": "Gerente",
+      "last": "2025-11-04"
+    },
+    {
+      "id": 6,
+      "user": "legal",
+      "email": "legal@smartdash.com",
+      "password": "123",
+      "role": "User",
+      "last": "2025-11-11"
+    }
+  ],
+  "sessions": [
+    {
+      "id": 1762821098655,
+      "token": "dzr67bwd9ymhtu610f",
+      "userId": 1,
+      "createdAt": "2025-11-11T00:31:38.655Z"
+    },
+    {
+      "id": 1762821103919,
+      "token": "g5qspxrivkmhtu652n",
+      "userId": 1,
+      "createdAt": "2025-11-11T00:31:43.919Z"
+    },
+    {
+      "id": 1762822684826,
+      "token": "8u6qgbklidhmhtv40wq",
+      "userId": 1,
+      "createdAt": "2025-11-11T00:58:04.826Z"
+    },
+    {
+      "id": 1762822698740,
+      "token": "fxmz503drx8mhtv4bn8",
+      "userId": 6,
+      "createdAt": "2025-11-11T00:58:18.740Z"
+    }
+  ]
+}
